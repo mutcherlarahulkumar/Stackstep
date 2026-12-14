@@ -21,7 +21,7 @@ dependencies:
   markdown: 7.3.1
   shadcn_ui: 0.57.2
   url_launcher: 6.3.3
-  uuid: 4.6.0
+  uuid: 4.7.0
   web_socket_channel: 3.0.3
 
 dev_dependencies:
